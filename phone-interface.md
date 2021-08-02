@@ -1,0 +1,2 @@
+- lightning -> dock connector audio in/out to sound card?  (would allow taking calls)
+- or, "emulate" a bluetooth speakerphone
